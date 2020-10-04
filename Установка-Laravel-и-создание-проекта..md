@@ -1,4 +1,4 @@
-# Установка Laravel-проекта.
+# Установка Laravel и создание проекта.
 
 ## Для начала нужно скачать на компьютер PHP.
 
@@ -11,5 +11,5 @@
 
 [PhpStorm for Windows](https://www.jetbrains.com/ru-ru/phpstorm/download/#section=windows)
 
-# Создаем проект в PhpStorm.
+## Создаем проект в PhpStorm.
 
