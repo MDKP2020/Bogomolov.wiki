@@ -37,7 +37,7 @@
 
 [PhpStorm for Windows](https://www.jetbrains.com/ru-ru/phpstorm/download/#section=windows)
 
-## Скачиваем Composer для создания Laravel-проекта и установки зависимостей.
+## Скачиваем Composer - менеджер зависимостей для PHP.
 
 [Composer](https://getcomposer.org/Composer-Setup.exe)
 
